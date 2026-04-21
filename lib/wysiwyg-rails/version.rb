@@ -1,5 +1,5 @@
 module WYSIWYG
   module Rails
-    VERSION = '1.0.8'
+    VERSION = '6.0.3'
   end
 end
